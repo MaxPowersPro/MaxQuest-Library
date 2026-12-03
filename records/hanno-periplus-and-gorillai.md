@@ -1,27 +1,27 @@
 ---
 id: hanno-periplus-and-gorillai
-title: "Hanno's Periplus and the 'gorillai': an ancient wild-people account"
+title: "Hanno's Periplus and the 'gorillai'"
 shelf: 02-origins-of-the-lore
-type: claim-review
+type: stub
 status: stub
 reliability: unrated
+access: not-found-yet
+rights: unknown
 identifiers: {}
-license: unknown
-saved_copy: none
+related: []
 date_checked: 2026-12-03
 read_in_full: no
 ---
 
-**Stub: topic placeholder. No claims are made here yet.**
+## Catalog note
+Placeholder card. Nothing is claimed yet.
 
-## Key questions
-What does the surviving text of Hanno's voyage say about hairy people? How old is the text and in what form does it survive? How and when did the word "gorilla" come to be applied to the African ape? What do scholars say about what Hanno's crew actually saw?
+## Read the original
+Candidate sources found by search. None is read or rated yet:
+- Translation, 'The Voyage of Hanno, King of the Carthaginians' (University of Szeged page): https://www.staff.u-szeged.hu/~gnovak/f99htHanno.htm
+- Berggorilla.org, on where the name gorilla comes from: https://berggorilla.org/en/gorillas/general/facts/where-does-the-name-gorilla-come-from
+- Down To Earth, on whether Hanno saw the great ape: https://www.downtoearth.org.in/africa/world-gorilla-day-2024-did-hanno-the-navigator-actually-see-the-great-ape-on-his-voyage-in-the-5th-century-bce
+- The original scientific publication that named the gorilla: to be located
 
-## Candidate sources found by search (not yet read, not yet rated)
-- A translation, "The Voyage of Hanno, King of the Carthaginians" (University of Szeged page): https://www.staff.u-szeged.hu/~gnovak/f99htHanno.htm
-- Down To Earth, article on whether Hanno saw the great ape: https://www.downtoearth.org.in/africa/world-gorilla-day-2024-did-hanno-the-navigator-actually-see-the-great-ape-on-his-voyage-in-the-5th-century-bce
-- Berggorilla.org, "Where does the name gorilla come from?": https://berggorilla.org/en/gorillas/general/facts/where-does-the-name-gorilla-come-from
-- Wikipedia, Periplus of Hanno (a starting map only): https://en.wikipedia.org/wiki/Periplus_of_Hanno
-
-## Needs
-Read the translation, find the scholarly sources on its date and transmission, and trace the naming of the gorilla to its original scientific publication.
+## Checks and gaps
+- Every source above must be opened, read and rated before this card makes any statement.

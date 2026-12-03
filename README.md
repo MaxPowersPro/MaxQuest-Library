@@ -2,7 +2,7 @@
 
 A vetted, sourced reference library behind the Maxquest field app. The goal is everything ever said about Bigfoot, Sasquatch, wild men and related beings, and the science that tests it, each item sorted, sourced and rated for how reliable the source is.
 
-Every record has its own permanent address in this repository, so links from the app never depend on another site's search pages.
+The originals are the content: each record is a catalog card that leads the reader to the source itself. Every record has its own permanent address in this repository, so links from the app never depend on another site's search pages.
 
 **Status: just started (2026-12-03).** The shelves, rules and record template are in place, and the first records are drafts. Nothing here claims to be complete. The library will say "everything we have found so far".
 

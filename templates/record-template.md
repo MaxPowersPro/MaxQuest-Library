@@ -2,27 +2,25 @@
 id: short-unique-name
 title: "Full title of the item"
 shelf: 01-claims-and-artifacts
-type: source-summary   # source-summary | claim-review | primary-source | essay
-status: stub           # stub | draft | verified
-reliability: 1         # 1-5, see docs/how-it-works.md
+type: source        # source | primary-source | stub
+status: stub        # stub | draft | verified
+reliability: unrated  # 1-5, see docs/how-it-works.md
+access: not-found-yet # full-text-hosted | free-to-read-elsewhere | abstract-only | lending-copy | paywalled | not-found-yet
+rights: unknown     # public-domain | open (name it) | copyrighted | unknown
 identifiers:
   doi:
   pubmed:
   other:
-license: unknown       # public-domain | open (name it) | not-open
-saved_copy: none
+related: []         # ids of related cards, with the relationship in the note below
 date_checked: YYYY-MM-DD
 read_in_full: no
 ---
 
-## What it is
+## Catalog note
+(One to three neutral sentences, our words.)
 
-## What it says
-(Only what the source itself says, in our own words.)
+## Read the original
+- 
 
-## What it does not say
-
-## How it connects to Bigfoot claims
-
-## Needs
-(Anything not yet checked.)
+## Checks and gaps
+- 
