@@ -6,7 +6,7 @@ The originals are the content: each record is a catalog card that leads the read
 
 **Status: just started (2026-12-03).** The shelves, rules and record template are in place, and the first records are drafts. Nothing here claims to be complete. The library will say "everything we have found so far".
 
-## The eight shelves
+## The nine shelves
 
 | Shelf | What it holds |
 |---|---|
@@ -18,5 +18,6 @@ The originals are the content: each record is a catalog card that leads the read
 | `shelves/06-indigenous-traditions` | Indigenous accounts, handled with the care described on that shelf |
 | `shelves/07-researchers-and-reference-data` | The researchers, and where the app's data comes from |
 | `shelves/08-primary-sources-and-media` | Newspapers, TV and radio news, books, and other primary sources |
+| `shelves/09-bad-sources-and-debunked-claims` | Fakes, fabricated citations, misattributions and debunked claims, each plainly marked as bad |
 
 Records live in `records/`. How they are rated and what may be hosted is in `docs/how-it-works.md`. Search words are in `docs/search-terms.md`.

@@ -19,6 +19,7 @@ Every fact on a card traces to a source that can be opened. A card that is only 
 - `verified` - the source's own record was checked and the card matches it
 - `draft` - the source exists and its details were checked, but it has not been read in full
 - `stub` - a placeholder with candidate sources only, nothing claimed
+- `bad` - kept on purpose as a known fake, error or debunked claim, with the reason stated (shelf 09)
 
 ## Reliability tiers
 | Tier | Kind of source |
