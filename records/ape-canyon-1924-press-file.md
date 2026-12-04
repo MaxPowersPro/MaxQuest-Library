@@ -11,7 +11,7 @@ identifiers:
   doi:
   pubmed:
   other:
-related: []
+related: [bfro-articles-lead-file]
 date_checked: 2026-12-04
 read_in_full: yes
 ---
@@ -43,3 +43,4 @@ read_in_full: yes
 - Found by searching the Library of Congress's free newspaper collection (Chronicling America) for July to September 1924. That collection holds only some newspapers, so this list is not complete.
 - Not yet found: The Oregonian of July 13, 1924 (named by secondary sources as the first report), the Kelso and Longview local papers, and the Portland papers.
 - Fred Beck's own 1967 book about the event is a later account, so it belongs on a separate card.
+- The BFRO media index (article 91) lists the Rainier Review & the Kelsonian of July 18, 1924, a local paper. Not yet found in a free archive. See [bfro-articles-lead-file](bfro-articles-lead-file.md).

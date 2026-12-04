@@ -11,7 +11,7 @@ identifiers:
   doi:
   pubmed:
   other:
-related: []
+related: [bfro-articles-lead-file]
 date_checked: 2026-12-04
 read_in_full: yes
 ---
@@ -45,3 +45,4 @@ read_in_full: yes
 - Not yet found: the Winsted Evening Citizen, the Hartford Courant and the Hartford Times, the local papers most closely involved, and the New York Herald of Aug. 30, 1895, cited in John Green's records.
 - Several other papers printed word-for-word copies of these wire reports. Only one printing of each report has a card unless the wording differs.
 - How the story began and who spread it are covered in later accounts. Those accounts are not checked here and belong on separate cards.
+- The BFRO media index (article 726) lists "Wild Man's Identity", The North Adams Transcript (North Adams, Mass.), Aug. 30, 1895. BFRO shows only a picture of the clipping, so whether it is about this story is not confirmed. See [bfro-articles-lead-file](bfro-articles-lead-file.md).

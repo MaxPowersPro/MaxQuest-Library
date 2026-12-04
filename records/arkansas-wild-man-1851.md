@@ -11,7 +11,7 @@ identifiers:
   doi:
   pubmed:
   other:
-related: []
+related: [bfro-articles-lead-file]
 date_checked: 2026-12-04
 read_in_full: yes
 ---
@@ -31,3 +31,4 @@ read_in_full: yes
 ## Checks and gaps
 - The original Memphis Enquirer of May 9, 1851 has not been found yet.
 - Found in the Library of Congress's free newspaper collection, which holds only some papers of the time.
+- The BFRO media index (article 605) lists another printing: The Star and Banner (Gettysburg, Pa.), July 11, 1851. That issue could not be opened at the Library of Congress on 2026-12-04. See [bfro-articles-lead-file](bfro-articles-lead-file.md).
