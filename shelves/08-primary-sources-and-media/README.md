@@ -15,7 +15,7 @@ Records for this shelf are in `records/` and carry `shelf: 08-primary-sources-an
 - [BFRO media article index: lead file](../../records/bfro-articles-lead-file.md): the BFRO's list of news articles, used only as leads, with each lead's trace status.
 
 ## Single articles traced from the BFRO index
-- [Iron County Register (Ironton, Mo.), 1881-04-14: Strickland's 'strange story'](../../records/iron-county-register-1881-04-14.md)
+- [Iron County Register (Ironton, Mo.), 1881-04-14: A strange story from Dent Township](../../records/iron-county-register-1881-04-14.md)
 - [The Corvallis Gazette (Corvallis, Ore.), 1882-04-14: A Wild Woman In the Woods](../../records/corvallis-gazette-1882-04-14.md)
 - [The River Press (Fort Benton, Mont.), 1882-11-01: A Wild Man in Idaho](../../records/river-press-1882-11-01.md)
 - [The Evening Statesman (Walla Walla, Wash.), 1904-07-08: Weird Being in Woods](../../records/evening-statesman-1904-07-08.md)
