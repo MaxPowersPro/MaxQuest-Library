@@ -23,7 +23,7 @@ read_in_full: yes
 **Found through:** [bfro-articles-lead-file](bfro-articles-lead-file.md)
 
 ## Catalog note
-*Our words:* Syndicated item datelined Mt. Sterling, Ill.: a hairy 'wild man' living in a mine cave is said to raid farms for calves and sheep; hunter Ambrose Smith describes a fight with it in the dark.
+*Our words:* Syndicated item datelined Mt. Sterling, Ill.: a 'wild man' living in a mine cave is said to raid farms for calves and sheep; hunter Ambrose Smith describes a fight with it in the dark.
 
 ## Read the original
 - Page image and record at the Library of Congress: http://www.loc.gov/resource/sn88076639/1922-01-19/ed-1/?sp=4
@@ -118,5 +118,5 @@ and next time I'll get him.'
 ## Checks and gaps
 - Article located and read in the machine text on 2026-12-04. The page image was not viewed directly.
 - The same article appears in the machine text of page 2 of this issue as well; only page 4 was copied here.
-- Undated in the paper except for the issue date. Also found in The St. Charles Herald (Hahnville, La.), 1922-02-04, page 3. The BFRO index lists the New Oxford Item (Pa.) of 1922-02-02.
+- Also found in The St. Charles Herald (Hahnville, La.), 1922-02-04, page 3. The BFRO index lists the New Oxford Item (Pa.) of 1922-02-02.
 - No original Illinois report has been found. The article names no newspaper source.
