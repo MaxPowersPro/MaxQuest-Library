@@ -2,7 +2,7 @@
 id: short-unique-name
 title: "Full title of the item"
 shelf: 01-claims-and-artifacts
-type: source        # source | primary-source | stub
+type: source        # source | primary-source | collection | stub
 status: stub        # stub | draft | verified
 reliability: unrated  # 1-5, see docs/how-it-works.md
 access: not-found-yet # full-text-hosted | free-to-read-elsewhere | abstract-only | lending-copy | paywalled | not-found-yet
