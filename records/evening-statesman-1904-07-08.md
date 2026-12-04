@@ -152,6 +152,6 @@ ent.
 ## Checks and gaps
 - Article located and read in the Library of Congress machine text on 2026-12-04. The page image was not viewed directly.
 - Headline cleaned up from the machine text (it reads "WEIRD? BEING IN WUUUS").
-- A dispatch datelined Vancouver, B.C., so a wire report. Its first printing (likely a British Columbia paper) has not been found.
+- A dispatch datelined Vancouver, B.C., so a wire report. An earlier printing of the same text is in The Morning Astorian (Astoria, Ore.) of 1904-07-07, page 7, headed "Wild Man of the Forest" (Historic Oregon Newspapers: https://oregonnews.uoregon.edu/lccn/sn85042400/1904-07-07/ed-1/seq-7/), so the "July 8" in this paper's dateline is its own date, not the date of the dispatch. Its first printing (likely a British Columbia paper) has not been found.
 - The origin story it gives is a newspaper's secondhand report of what Indians are said to have told King. No nation or speaker is named, so it is not a source for Indigenous tradition (see shelf 06 rules).
 - BFRO media article #751 is this item. BFRO's index cuts the paper's name to "The Evening Sta..."; it is the Walla Walla Evening Statesman, not the Washington, D.C. Evening Star (that day's Evening Star was checked and does not carry it).

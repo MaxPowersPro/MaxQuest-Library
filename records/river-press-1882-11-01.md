@@ -11,7 +11,7 @@ identifiers:
   doi:
   pubmed:
   other: "Library of Congress, Chronicling America. Newspaper LCCN sn85053157, issue of 1882-11-01. Page: http://www.loc.gov/resource/sn85053157/1882-11-01/ed-1/?sp=8"
-related: [bfro-articles-lead-file]
+related: [bfro-articles-lead-file, idaho-wild-man-1882]
 date_checked: 2026-12-04
 read_in_full: yes
 ---
@@ -20,7 +20,7 @@ read_in_full: yes
 
 **Newspaper:** The River Press (Fort Benton, Mont.)
 **Date:** 1882-11-01
-**Found through:** [bfro-articles-lead-file](bfro-articles-lead-file.md)
+**Part of:** [idaho-wild-man-1882](idaho-wild-man-1882.md)
 
 ## Catalog note
 *Our words:* Reprinted from the Hailey Times: two cowboys hunting lost cattle on Camas Prairie, Idaho, say they chased a hair-covered 'wild man' wearing skins across the lava, fired their revolvers, and watched it leap away. The writer links it to an older local tale.
@@ -114,3 +114,4 @@ to the county authorities.-Hailey Times.
 - Headline taken from the machine text. The sub-headline's second word is misread ("Veraioues"); BFRO prints it as "Vicarious". It has not been checked against the page image.
 - The item ends with the credit "Hailey Times", so this is a reprint. The Hailey Times issue it came from has not been found, so the month the sighting refers to ("the first day of this month") is not yet known.
 - BFRO media article #15 is this item.
+- At least eight other papers printed the same story in November and December 1882; see the press file.
