@@ -17,6 +17,7 @@ Records for this shelf are in `records/` and carry `shelf: 08-primary-sources-an
 - [The 1882 Camas Prairie, Idaho 'wild man' (Hailey Times story): press file](../../records/idaho-wild-man-1882.md)
 - [The 1891 and 1894 Vandalia, Illinois 'wild man' reports: press file](../../records/vandalia-wild-man-1891-1894.md)
 - [The 1902 Chesterfield, Idaho 'hair-covered human monster': press file](../../records/chesterfield-idaho-1902.md)
+- [British Columbia 'Sasquatch' and 'hairy giants' in US newspapers, 1934-1959: press file](../../records/british-columbia-sasquatch-press-1934-1959.md): linked pages, text not copied (newer than 1931).
 - [BFRO media article index: lead file](../../records/bfro-articles-lead-file.md): the BFRO's list of news articles, used only as leads, with each lead's trace status.
 
 ## Single articles traced from the BFRO index
@@ -27,3 +28,4 @@ Records for this shelf are in `records/` and carry `shelf: 08-primary-sources-an
 - [The Rock Island Argus (Rock Island, Ill.), 1883-12-11: A Wild Man of the Woods (Columbiana County, Ohio)](../../records/rock-island-argus-1883-12-11.md)
 - [Sioux County Pioneer (Fort Yates, N.D.), 1922-01-19: Wild Man Lives Alone in Cave (Mt. Sterling, Ill.)](../../records/sioux-county-pioneer-1922-01-19.md)
 - [The Indianapolis Times, 1929-07-26: Posse Trails Gorilla Terror (Elizabeth, Ill.)](../../records/indianapolis-times-1929-07-26.md)
+- [Imperial Valley Press (El Centro, Calif.), 1938-04-15: Swamplands Combed For Wild Dog Man In Alabama Wilds (Anniston, Ala.)](../../records/imperial-valley-press-1938-04-15.md)

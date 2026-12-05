@@ -11,8 +11,8 @@ identifiers:
   doi:
   pubmed:
   other: "bfro.net/GDB/newart.asp; each item at bfro.net/GDB/show_article.asp?id=N"
-related: [bfro-legends-lead-file, iron-county-register-1881-04-14, corvallis-gazette-1882-04-14, idaho-wild-man-1882, evening-statesman-1904-07-08, gallipolis-wild-man-1869, davenport-wild-boy-1869, new-orleans-daily-democrat-1879-10-31, rock-island-argus-1883-12-11, vandalia-wild-man-1891-1894, chesterfield-idaho-1902, sioux-county-pioneer-1922-01-19, indianapolis-times-1929-07-26, arkansas-wild-man-1851, ape-canyon-1924-press-file, winsted-wild-man-1895]
-date_checked: 2026-12-04
+related: [bfro-legends-lead-file, iron-county-register-1881-04-14, corvallis-gazette-1882-04-14, idaho-wild-man-1882, evening-statesman-1904-07-08, gallipolis-wild-man-1869, davenport-wild-boy-1869, new-orleans-daily-democrat-1879-10-31, rock-island-argus-1883-12-11, vandalia-wild-man-1891-1894, chesterfield-idaho-1902, sioux-county-pioneer-1922-01-19, indianapolis-times-1929-07-26, arkansas-wild-man-1851, ape-canyon-1924-press-file, winsted-wild-man-1895, imperial-valley-press-1938-04-15, british-columbia-sasquatch-press-1934-1959]
+date_checked: 2026-12-05
 read_in_full: no
 ---
 
@@ -60,7 +60,7 @@ Status key: **Card** = BFRO's own article found and carded. **Same event / same 
 | 471 | 1891-11-15 | Davenport Daily Leader | Okaw bottoms near Vandalia, Ill. | Not found. Same scare carded from another paper: [vandalia-wild-man-1891-1894](vandalia-wild-man-1891-1894.md) | Same scare as 421, different paper |
 | 421 | 1891-12-04 | Decatur Daily Republican | London and Carson townships, Fayette County, Ill. | Not found. Same scare carded from another paper: [vandalia-wild-man-1891-1894](vandalia-wild-man-1891-1894.md) | Same scare as 471, different paper |
 | 422 | 1894-07-25 | Davenport Daily Leader | Louden Township near Vandalia, Ill. | Not found. Same 1894 report carded from another paper: [vandalia-wild-man-1891-1894](vandalia-wild-man-1891-1894.md) | Same county as 471 and 421, three years later |
-| 726 | 1895-08-30 | The North Adams Transcript (Mass.) | Berkshire County, Mass. | Not found. BFRO page is an image only. Possibly the 1895 Winsted/Colebrook story (same week, border area); see [winsted-wild-man-1895](winsted-wild-man-1895.md). Not confirmed | Unknown |
+| 726 | 1895-08-30 | The North Adams Transcript (Mass.) | Berkshire County, Mass. | Not found. BFRO page is an image only. Possibly the 1895 Winsted/Colebrook story (same week, border area); see [winsted-wild-man-1895, imperial-valley-press-1938-04-15, british-columbia-sasquatch-press-1934-1959](winsted-wild-man-1895.md). Not confirmed | Unknown |
 | 570 | 1902-01-29 | Dubuque Telegraph-Herald | Chesterfield, Bannock County, Idaho | **Same event found in other papers:** [chesterfield-idaho-1902](chesterfield-idaho-1902.md) (2 cards, earliest 1902-01-28) | Dispatch; the Oregonian names the Deseret News as source |
 | 751 | 1904-07-08 | The Evening Statesman (Walla Walla, Wash.) | Campbell River, Vancouver Island, B.C. | **Card:** [evening-statesman-1904-07-08](evening-statesman-1904-07-08.md). An earlier printing (Morning Astorian, 1904-07-07) is noted on the card | Dispatch from Vancouver, B.C. |
 | 235 | 1911-10-15 | The Tacoma Daily Ledger | Suiattle River, Wash. | Not found. Not known to be in Chronicling America (a web search found it only in a paid archive) | A man's own memoir of 1860s-70s surveying (per BFRO) |
@@ -86,4 +86,29 @@ Status key: **Card** = BFRO's own article found and carded. **Same event / same 
 - Searched with no match: Pownal 1879 (Vermont Phoenix and a general search), Centreville 1883, Logan County 1887, Locust Grove 1885, Jacksonville 1890, Maywood 1890-91, British Columbia 1884, West Virginia 1919, Cobalt 1923, Coshocton 1930, St. Peters River 1839. The Alton, Mo. 1925 search failed with a server error and was not repeated.
 - Not searched: the 1786, 1793, 1800 and 1818 items (outside or at the edge of these collections).
 - Many of the named papers (the Decatur and Davenport papers, the Fort Wayne Gazette, the Hartford Courant, the New York Times, the Chicago Inter Ocean) are held in paid archives. Their articles would need a card that links to the paper's own archive, under the copyright rule in the library's how-it-works notes.
-- Articles from 1931 onward have not been started.
+
+## Leads dated 1931 to 1963 (11 entries), traced 2026-12-05
+Chronicling America stops at 1963, so this is the last stretch the free newspaper collections can cover. Papers from 1931 on are newer than the library's public-domain line: found articles get a card that links to the page, without copying the text.
+
+| BFRO ID | Date | Paper (as BFRO gives it) | Place of the event | Status | Reprint or independent |
+|---|---|---|---|---|---|
+| 574 | 1934-03-02 | The Fresno Bee | British Columbia | Not found. Searched "wild man" with Canada, and hairy with Vancouver, 1934-02-20 to 03-25: only unrelated hits. Other British Columbia reports of 1934-35 were found: see [british-columbia-sasquatch-press-1934-1959](british-columbia-sasquatch-press-1934-1959.md) | Unknown |
+| 576 | 1938-04-15 | The Oshkosh Northwestern | Calhoun County, Ala. | **Same dispatch, same day, other paper:** [imperial-valley-press-1938-04-15](imperial-valley-press-1938-04-15.md) | United Press wire story from Anniston (confirmed on the page) |
+| 701 | 1938-05-23 | The Daily Messenger | British Columbia | Not found. Searched Harrison, giant and Indians, May-June 1938: hits not about it | Unknown |
+| 426 | 1942-03-30 | Carbondale Free Press | Jefferson County, Ill. | Not found. One search had no hits; a second failed with a network error and was not repeated | Unknown |
+| 63 | 1946-04-16 | North Bay Nugget | Ontario | Not searched. Canadian paper, outside both collections | Local area report |
+| 238 | 1949-05-15 | Farthest Frontier | Douglas County, Ore. | Not searched. Not known to be a newspaper; the title may be a book or magazine | Unknown |
+| 86 | 1958-10-06 | The Province (Vancouver) | Del Norte County, Calif. | Not searched. Canadian paper, outside both collections | Unknown |
+| 87 | 1958-10-16 | San Francisco Chronicle | Del Norte County, Calif. | Not found. "bigfoot", "big foot" with tracks, and "Bluff Creek", Aug. 1958 to June 1959: no hits. The 1958 California papers do not appear to be in Chronicling America | Unknown |
+| 171 | 1958-10-26 | San Francisco Chronicle | Humboldt County, Calif. | Not found. Same searches as 87 | Unknown |
+| 181 | 1963-01-29 | Union Democrat (Sonora, Calif.) | Tuolumne County, Calif. | Not found. "Tuolumne monster", Jan.-Mar. 1963: no hits | Local report (per BFRO) |
+| 182 | 1963-01-30 | Union Democrat (Sonora, Calif.) | Tuolumne County, Calif. | Not found. Same search as 181 | Local report (per BFRO) |
+
+## Found along the way (not in the BFRO index)
+- A search for the word "sasquatch" across 1931-1963 found 8 pages; 5 are real reports and 3 are a racehorse named Sasquatch. A search for "hairy giants" found 3 more British Columbia reports, including the 1941 Ruby Creek (Chapman) story. All 8 real reports are listed in [british-columbia-sasquatch-press-1934-1959](british-columbia-sasquatch-press-1934-1959.md).
+
+## Leads dated 1964 onward
+- The BFRO index has well over 150 entries from 1964 to 1979 alone, and more after that. Most are from the 1970s: Washington State, Illinois, Iowa, California, Florida (the Skunk Ape, 1971-1979) and Utah.
+- None of these papers is in Chronicling America or Historic Oregon Newspapers. They are all under copyright and held in paid or publisher archives. A card for one of them can only link to where the article can be read legally; it cannot copy the text.
+- Not started.
+
