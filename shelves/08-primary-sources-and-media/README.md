@@ -18,6 +18,7 @@ Records for this shelf are in `records/` and carry `shelf: 08-primary-sources-an
 - [The 1891 and 1894 Vandalia, Illinois 'wild man' reports: press file](../../records/vandalia-wild-man-1891-1894.md)
 - [The 1902 Chesterfield, Idaho 'hair-covered human monster': press file](../../records/chesterfield-idaho-1902.md)
 - [British Columbia 'Sasquatch' and 'hairy giants' in US newspapers, 1934-1959: press file](../../records/british-columbia-sasquatch-press-1934-1959.md): linked pages, text not copied (newer than 1931).
+- [The 1965 Monroe County, Michigan 'monster': press file](../../records/monroe-monster-1965.md): links only (under copyright).
 - [BFRO media article index: lead file](../../records/bfro-articles-lead-file.md): the BFRO's list of news articles, used only as leads, with each lead's trace status.
 
 ## Single articles traced from the BFRO index
