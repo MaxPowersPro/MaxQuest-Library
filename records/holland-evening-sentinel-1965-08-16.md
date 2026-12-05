@@ -3,41 +3,43 @@ id: holland-evening-sentinel-1965-08-16
 title: "Monroe Police Seek 'Monster'"
 shelf: 08-primary-sources-and-media
 type: primary-source
-status: draft
+status: verified
 reliability: 4
-access: not-found-yet
+access: free-to-read-elsewhere
 rights: copyrighted
 identifiers:
   doi:
   pubmed:
-  other: "The Holland Evening Sentinel (Holland, Mich.), Monday, August 16, 1965. Page number not known."
+  other: "Newspapers.com image 34739912: The Holland Evening Sentinel (Holland, Mich.), Monday, August 16, 1965, page 1"
 related: [monroe-monster-1965, bfro-articles-lead-file]
 date_checked: 2026-12-05
-read_in_full: no
+read_in_full: yes
 ---
 
 # Monroe Police Seek 'Monster'
 
 **Newspaper:** The Holland Evening Sentinel (Holland, Mich.)
-**Date:** Monday, 1965-08-16
+**Date:** Monday, 1965-08-16, page 1
 **Part of:** [monroe-monster-1965](monroe-monster-1965.md)
 
 ## Catalog note
-*Our words:* United Press International dispatch from Monroe, Mich.: State Police are checking a run of reports of a hairy monster said to have hit a young woman named Christine in the eye. The Monroe County sheriff says he knows nothing about it, and the word "bear" appears in a quoted remark.
+*Our words:* United Press International dispatch from Monroe, Mich. State Police say they are checking more than a dozen reports, going back to June, of a huge, hairy creature in Monroe County. The latest is from Mrs. Ruth Owens of Monroe and her daughter, 17, who said on the Friday night before that it came out of the woods, grabbed the girl by the hair through the car and struck her head against the door; the county sheriff says he knows of nothing but a bear seen in June.
 
 ## Read the original
-- The page itself has not been found yet. The Holland Evening Sentinel is held in Newspapers.com, a paid archive.
-- **How the card was made:** from a screen photo of the clipping as shown on TV, in *MonsterQuest*, season 1, episode 1, "Chasing Bigfoot" (seen on a streaming service, about 22 minutes before the end). Only the top half of the article and three of its columns are visible. The headline is cut off after "Mon"; the full headline is likely "Monroe Police Seek 'Monster'" but that is not confirmed.
+- Page image at Newspapers.com (paid archive, login needed): https://www.newspapers.com/image/34739912/
+- The article is in the top half of the front page, three columns, under the weather report.
 
-## What can be read in the screen photo
-- Masthead and date: "The Holland Evening Sentinel", "Holland, Michigan, Monday, August 16, 1965".
-- Dateline: "MONROE (UPI)".
-- Names: Monroe County Sheriff Charles Harrington; "Christine".
+## What the article says that matters for checking later write-ups
+- The girl's name is printed as **"Christine Van Archer"**, not "Van Acker". The spelling in other printings and in the local Monroe paper has not been checked yet.
+- The event is placed on "Friday night" before Monday, August 16, 1965, so Friday, August 13.
+- The sightings are placed in Frenchtown and Ash townships.
+- No mention of quills.
+
+## How this card was found
+- Max first saw the clipping on TV, in *MonsterQuest*, season 1, episode 1, "Chasing Bigfoot". The page was then opened at Newspapers.com on 2026-12-05 and matches what the programme showed.
 
 ## Reprint or independent
-- Wire story (UPI), visible on the clipping. Many papers will have printed it.
+- Wire story (UPI), confirmed on the page. See the press file for other papers that printed it.
 
-## Checks and gaps
-- The original page needs to be found and opened, to confirm the full headline, the page number and the rest of the article.
-- A TV programme showing a clipping is not the clipping. The masthead and type look like a normal newspaper page, but this card stays `draft` until the page is found.
-- The text is not copied here (1965, under copyright). The screen photo is not stored here either: TV is indexed, never copied.
+## Why the text is not copied here
+Published in 1965, so it is under copyright. The card summarizes and links.
