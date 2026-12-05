@@ -19,7 +19,7 @@ read_in_full: no
 # The 1965 Monroe County, Michigan 'monster': press file
 
 ## Catalog note
-*Our words:* Newspaper reports from August 1965 of a hairy "monster" near Monroe, Michigan, after a young woman, Christine Van Acker, reported being struck in the face. Every item is under copyright, so this file only lists and links them.
+*Our words:* Newspaper reports from August 1965 of a hairy "monster" near Monroe, Michigan, after a young woman reported being struck in the face. The clipping gives her first name, Christine; later write-ups give her surname as Van Acker, not yet confirmed from a 1965 page. Every item is under copyright, so this file only lists and links them.
 
 ## The file, in date order
 | Date | Newspaper | Item | Status |
